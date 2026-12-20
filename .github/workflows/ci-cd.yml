@@ -3,8 +3,6 @@ name: Ships 100x100 CI/CD
 on:
   push:
     branches: [ main ]
-  pull_request: 
-    branches: [main]
   workflow_dispatch: null
 
 jobs:
